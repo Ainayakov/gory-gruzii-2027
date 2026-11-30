@@ -1,5 +1,65 @@
 <!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Горы Грузии 2027 — план поездки</title><meta name="description" content="Интерактивный план поездки в Тбилиси и Гудаури 16–24 февраля 2027 года"><style>
 :root{font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:#102f36;background:#eef5f3;font-size:16px}*{box-sizing:border-box}body{margin:0}a{color:#126b62}button,input{font:inherit}button{cursor:pointer}.hero{min-height:390px;background:linear-gradient(90deg,rgba(4,30,42,.92),rgba(8,77,84,.35)),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1800&q=85') center 44%/cover;color:white;padding:60px max(24px,calc((100vw - 1160px)/2))}.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-weight:700;font-size:.8rem;color:#b9e6db}h1{font-size:clamp(2.6rem,6vw,5rem);line-height:1.02;margin:20px 0 15px}.hero p{font-size:1.15rem;max-width:650px}.wrap{max-width:1160px;margin:auto;padding:28px 24px 70px}.summary{display:flex;gap:12px;flex-wrap:wrap;margin:-54px 0 25px;position:relative}.pill{background:#fff;padding:16px 22px;border-radius:16px;box-shadow:0 9px 28px #123a3620;min-width:165px}.pill strong{display:block;font-size:1.35rem}.pill span{color:#607671;font-size:.85rem}nav{display:flex;gap:8px;overflow-x:auto;padding:5px 0 17px;scrollbar-width:thin}nav button{white-space:nowrap;background:white;border:1px solid #cadbd6;border-radius:999px;padding:11px 17px;color:#21443e}nav button.active,nav button:hover{background:#196f65;color:white;border-color:#196f65}.panel{background:white;border:1px solid #dce8e4;border-radius:20px;padding:clamp(20px,4vw,38px);box-shadow:0 8px 30px #163b3410;min-height:400px}.panel h2{font-size:1.9rem;margin:0 0 8px}.muted{color:#627a75}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:22px}.card{background:#f6faf9;border:1px solid #dce9e5;border-radius:14px;padding:20px}.card h3{margin:0 0 9px;font-size:1.13rem}.card p{margin:0 0 10px;line-height:1.5}.tag{font-size:.8rem;color:#176d62;font-weight:700;text-transform:uppercase;letter-spacing:.05em}.photo{width:100%;height:220px;object-fit:cover;border-radius:13px;margin:16px 0}.link{display:inline-block;margin:10px 8px 0 0;padding:10px 14px;background:#e5f4ef;border-radius:10px;text-decoration:none;font-weight:650}.link:hover{background:#cdebe1}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.field{display:flex;flex-direction:column;gap:5px;min-width:130px}.field label{font-size:.84rem;color:#59716b;font-weight:600}input[type=number]{width:100%;padding:10px;border:1px solid #aec8c1;border-radius:9px;background:white}input[type=checkbox]{accent-color:#176f63;width:19px;height:19px}.budget-table{width:100%;border-collapse:collapse;margin-top:20px}.budget-table th,.budget-table td{padding:12px;border-bottom:1px solid #e2ece8;text-align:left}.budget-table th{color:#55716b;font-size:.83rem}.budget-table input{max-width:140px}.totals{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}.totals div{background:#176e63;color:white;border-radius:14px;padding:20px}.totals strong{display:block;font-size:1.6rem;margin-top:5px}.note{background:#fff8e8;border-left:4px solid #dcaa47;padding:14px 18px;border-radius:7px;margin:18px 0}.checks{display:grid;gap:10px;margin-top:20px}.check{display:flex;align-items:center;gap:11px;padding:14px;background:#f6faf9;border-radius:10px}.check:has(input:checked){color:#6b827c;text-decoration:line-through}.footer{color:#6b807a;font-size:.85rem;margin-top:28px}.small{font-size:.85rem}.rate-box{display:flex;gap:14px;align-items:end;flex-wrap:wrap;margin:20px 0}.choice{border:2px solid #d5e5e0;background:#fff;border-radius:16px;padding:18px;margin:13px 0}.choice.recommend{border-color:#1b8978;background:#f3fbf8}.choice .meta{color:#50716b;font-size:.88rem;margin:7px 0}.choice h3{font-size:1.16rem;margin:5px 0}.choice p{line-height:1.5;margin:8px 0}.choice .price{font-size:1.1rem;font-weight:800;color:#155d54}.status{display:inline-block;border-radius:999px;padding:5px 10px;background:#dcefe9;color:#16685c;font-size:.78rem;font-weight:700}.status.pending{background:#fff2d8;color:#865913}.sectionlead{font-size:1.05rem;line-height:1.6}.hero-credit{font-size:.73rem;color:#d7e9e6;margin-top:45px}@media(max-width:650px){.hero{min-height:280px;padding-top:38px}.summary{margin-top:-30px}.pill{flex:1;min-width:135px}.totals{grid-template-columns:1fr}.budget-table{display:block;overflow-x:auto}.panel{min-height:0}}
+/* Visual refresh */
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#203238;background:#f4f4ef}
+body{background:radial-gradient(circle at 85% 12%,#dcece8 0,transparent 32%),linear-gradient(180deg,#ecf3f0 0,#f7f5ee 42%,#f5f3ed 100%);min-height:100vh}
+.hero{position:relative;min-height:485px;overflow:hidden;background:linear-gradient(95deg,rgba(9,34,43,.94) 0%,rgba(10,41,52,.72) 47%,rgba(10,40,48,.18) 100%),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1800&q=90') center 42%/cover;padding-top:77px}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:130px;background:linear-gradient(transparent,rgba(12,39,44,.44));pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 12px;border:1px solid #cce8db6b;border-radius:999px;background:#163d4594;color:#d9f1e6;font-size:.72rem;letter-spacing:.18em}
+.eyebrow:before{content:"✦";color:#dfb775;font-size:.85rem}
+h1{max-width:720px;font-weight:800;letter-spacing:-.055em;font-size:clamp(3.25rem,7vw,6.4rem);line-height:.94;text-shadow:0 8px 40px #09262f77}
+.hero p{font-size:clamp(1rem,2vw,1.25rem);color:#e7f1ec;line-height:1.6}
+.hero-credit{color:#e7f1ecb8}
+.wrap{max-width:1210px;padding-top:0}
+.summary{margin:-55px 0 25px;gap:14px;z-index:2}
+.pill{flex:1;min-width:180px;padding:21px 24px;border:1px solid #f9fffe;border-radius:18px;background:#fffffff2;box-shadow:0 16px 38px #0d384127;backdrop-filter:blur(14px)}
+.pill strong{font-size:1.65rem;color:#163f45;letter-spacing:-.04em}
+.pill span{display:block;margin-top:5px;color:#607773;line-height:1.4}
+nav{position:sticky;top:0;z-index:10;margin:0 -6px 18px;padding:14px 6px;background:#f4f4efeb;backdrop-filter:blur(18px);border-radius:0 0 14px 14px}
+nav button{padding:12px 18px;border:1px solid #d1ddd8;border-radius:11px;color:#315456;font-weight:700;transition:transform .2s,background .2s,border-color .2s,box-shadow .2s}
+nav button:hover{transform:translateY(-2px)}
+nav button.active{background:#164d55;border-color:#164d55;box-shadow:0 7px 16px #164d5533}
+.panel{border:1px solid #e6eae4;border-radius:24px;padding:clamp(23px,4.5vw,52px);box-shadow:0 24px 60px #18394412;background:#fffffff7}
+.panel h2{font-size:clamp(2rem,3vw,2.7rem);letter-spacing:-.045em;color:#163b43}
+.panel h2:after{content:"";display:block;width:52px;height:4px;margin:16px 0 22px;border-radius:4px;background:#d19d5d}
+.panel>h3{margin-top:36px;color:#183e45;font-size:1.3rem}
+.muted{color:#657a77;line-height:1.65}
+.sectionlead{font-size:1.12rem;color:#405e61}
+.grid{gap:17px}
+.card{border:1px solid #e0eae5;border-radius:17px;background:linear-gradient(155deg,#fff,#f6faf7);box-shadow:0 8px 25px #1740490c;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 15px 30px #17404917}
+.card h3,.choice h3{color:#1b4549;letter-spacing:-.02em}
+.card p,.choice p{line-height:1.62}
+.choice{padding:24px;border:1px solid #dce6e1;border-radius:18px;box-shadow:0 10px 25px #214b4810}
+.choice.recommend{background:linear-gradient(125deg,#f2faf5,#eaf6f0);border-color:#65a998}
+.choice .price,.card .price{font-size:1.17rem;font-weight:800;color:#14675d}
+.status{padding:7px 11px}
+.link{color:#14584f;background:#e4f3e9;border:1px solid #cbe6d8;transition:background .2s,transform .2s}
+.link:hover{background:#d3ebdd;transform:translateY(-2px)}
+.link:after{content:" ↗"}
+.photo{height:clamp(220px,30vw,340px);border-radius:18px;box-shadow:0 18px 35px #1d414223}
+.note{background:#fff6e8;border:1px solid #f0dfc1;border-left:4px solid #d59b59;padding:19px 22px;line-height:1.65}
+.field{gap:7px;color:#4d696a;font-size:.89rem;font-weight:700}
+input[type=number]{border:1px solid #c5d8d3;border-radius:11px;padding:12px 13px;color:#153f45;box-shadow:inset 0 1px 3px #183a4210}
+input[type=number]:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #d5a765;outline-offset:2px}
+#sharedRows{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+#sharedRows .card{padding:16px}
+#personRows .choice{margin:20px 0;padding:24px}
+#personRows .choice>h3{font-size:1.3rem;margin-bottom:18px}
+#personRows .choice .card{background:#f8faf8}
+#personRows .choice .card h3{border-bottom:1px solid #e1ebe6;padding-bottom:11px}
+#personRows .grid{grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:13px}
+#groupTotals{grid-template-columns:repeat(3,minmax(0,1fr))}
+#groupTotals .card{background:#164d55;border-color:#164d55;color:#eaf5f0;padding:23px}
+#groupTotals .card:nth-child(2){background:#256c66;border-color:#256c66}
+#groupTotals .card:nth-child(3){background:#6b685a;border-color:#6b685a}
+#groupTotals .card h3{color:#fff;font-size:1.23rem}
+#groupTotals .card p{border-top:1px solid #ffffff38;padding-top:10px;margin-top:10px}
+#groupTotals .card .price{color:#fff;font-size:1.2rem}
+.footer{max-width:850px;margin:36px auto 0;text-align:center;line-height:1.55}
+@media(max-width:750px){.hero{min-height:355px;padding:46px 22px 90px;background-position:58% center}.summary{margin-top:-47px}.pill{min-width:130px;padding:16px}.pill strong{font-size:1.35rem}nav{top:0}.panel{padding:22px}#groupTotals{grid-template-columns:1fr}#personRows .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:440px){.hero{min-height:335px}.hero p{font-size:1rem}.summary{gap:8px}.pill{min-width:calc(50% - 8px);padding:13px}.pill span{font-size:.75rem}nav button{padding:10px 14px}#personRows .grid{grid-template-columns:1fr 1fr}.choice{padding:16px}#personRows .choice{padding:16px}#personRows .card{padding:14px}}
 </style></head><body><header class="hero"><div class="eyebrow">Зимний маршрут · 2027</div><h1>Горы Грузии</h1><p>Тбилиси и Гудаури · 16–24 февраля · шесть участников</p><div class="hero-credit">Фото: Unsplash</div></header><main class="wrap"><div class="summary"><div class="pill"><strong>9 дней</strong><span>16–24 февраля</span></div><div class="pill"><strong>6 человек</strong><span>5 сноубордистов · Наталья на лыжах</span></div><div class="pill"><strong>4 дня</strong><span>катание 18–21 февраля</span></div></div><nav id="tabs" aria-label="Разделы поездки"></nav><section class="panel" id="content" aria-live="polite"></section><p class="footer">План редактируется в исходном репозитории. Обновления публикуются по тому же адресу. Суммы и курсы — расчётные, уточняйте перед оплатой.</p></main><script>
 const names=['Маршрут','Перелёт','Тбилиси','Трансфер','Гудаури','Обучение','Прокат','Ски-пасс','Бюджет','Подготовка'];const urls={flight:'https://www.google.com/travel/flights',hotel:'https://www.booking.com/searchresults.html?ss=Tbilisi%2C%20Georgia',gudauriHotel:'https://www.booking.com/searchresults.html?ss=Gudauri%2C%20Georgia',transfer:'https://gotrip.ge/en/transfer/from-tbilisi-to-gudauri',tkemali:'https://www.gudauri.info/transfer_tkemali/',getour:'https://www.gudauri.info/transfer_getour/',school:'https://gudauri.school/en/',rental:'https://gudauri.school/en/rental',pass:'https://mta.ski/en/news/faq-ge',map:'https://www.google.com/maps/search/?api=1&query=Gudauri%20Georgia',tb1:'https://www.booking.com/hotel/ge/h-amp-b-apartments-besik.en-gb.html',tb2:'https://www.booking.com/hotel/ge/gtnl-apart.en-gb.html',gd1:'https://www.gudauri.info/accommodation/apartment_elka/apartment_sunrise/',gd2:'https://www.airbnb.com/rooms/22179619',passprices:'https://gudauri.com/ka/winter/ski-passes.html'};const link=(url,label)=>`<a class="link" href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`;const card=(title,text,extra='')=>`<article class="card"><h3>${title}</h3><p>${text}</p>${extra}</article>`;const photo=(url,alt)=>`<img class="photo" loading="lazy" src="${url}" alt="${alt}">`;
 const sections=[
